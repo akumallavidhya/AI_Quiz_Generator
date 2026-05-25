@@ -1,0 +1,50 @@
+easy|What is Python?|Programming Language|Programming Language,Database,Browser,Operating System
+easy|What does CPU stand for?|Central Processing Unit|Central Processing Unit,Central Program Unit,Computer Power Unit,Control Processing Unit
+easy|What is AI?|Artificial Intelligence|Artificial Intelligence,Artificial Interface,Advanced Internet,Automated Input
+easy|What does RAM stand for?|Random Access Memory|Random Access Memory,Read Access Memory,Run Access Memory,Random Active Memory
+easy|Which keyword is used to define a function in Python?|def|def,function,define,fun
+easy|Which symbol is used for comments in Python?|#|#,//,/*,--
+easy|What is the brain of the computer?|CPU|CPU,RAM,Keyboard,Monitor
+easy|Which language is mainly used for AI development?|Python|Python,HTML,CSS,SQL
+easy|What is the full form of HTML?|Hyper Text Markup Language|Hyper Text Markup Language,High Text Markdown Language,Hyper Tool Markup Language,Home Text Markup Language
+easy|Which device is used to display output?|Monitor|Monitor,Keyboard,Mouse,CPU
+
+medium|Who developed Python?|Guido van Rossum|Dennis Ritchie,James Gosling,Guido van Rossum,Bjarne Stroustrup
+medium|What is Machine Learning?|Subset of AI|Subset of AI,Programming Language,Operating System,Web Browser
+medium|Which data type stores true or false values?|Boolean|Boolean,Integer,String,List
+medium|What is the extension of Python files?|.py|.java,.html,.py,.exe
+medium|Which loop is used when the number of iterations is known?|for loop|while loop,do while loop,for loop,nested loop
+medium|Which function is used to take user input in Python?|input|print,input,scan,read
+medium|Which keyword is used for conditional statements in Python?|if|for,while,if,def
+medium|What is cloud computing?|Delivery of services over internet|Delivery of services over internet,Programming Language,Database System,Hardware Device
+medium|Which operator is used for addition in Python?|+|+,*,-,/
+medium|Which collection type stores key-value pairs?|Dictionary|List,Tuple,Dictionary,String
+
+hard|What is Data Science?|Field of analyzing data|Field of analyzing data,Web Designing,Game Development,Networking
+hard|Which company developed the Python language initially?|CWI Netherlands|Microsoft,Google,CWI Netherlands,IBM
+hard|What is the purpose of a compiler?|Convert source code to machine code|Run games,Design websites,Convert source code to machine code,Store data
+hard|Which Python library is used for data analysis?|Pandas|NumPy,Tkinter,Pandas,Flask
+hard|What is the use of the len() function?|Find length of object|Delete variable,Create function,Find length of object,Stop program
+hard|Which keyword is used to create a class in Python?|class|object,struct,class,define
+hard|What is cybersecurity?|Protection of systems and data|Web development,Database management,Protection of systems and data,Game programming
+hard|Which module is used for random number generation in Python?|random|time,random,math,os
+hard|Which statement is used to handle exceptions in Python?|try except|if else,for loop,try except,switch
+hard|What is an API?|Application Programming Interface|Advanced Program Internet,Application Programming Interface,Automated Program Input,Application Process Integration
+
+easy|Which company created Windows?|Microsoft|Apple,Google,Microsoft,IBM
+easy|What is the full form of USB?|Universal Serial Bus|Universal System Bus,Universal Serial Bus,United Service Bus,Universal Speed Bus
+easy|Which key is used to refresh a webpage?|F5|F1,F5,F12,Esc
+easy|What is the shortcut for copy in Windows?|Ctrl+C|Ctrl+X,Ctrl+Z,Ctrl+C,Ctrl+V
+easy|Which device is used to input text?|Keyboard|Mouse,Monitor,Keyboard,Printer
+
+medium|Which Python function displays output on screen?|print|input,print,display,show
+medium|Which keyword is used to exit a loop?|break|continue,pass,break,stop
+medium|What is the default file extension for Excel files?|.xlsx|.docx,.pptx,.xlsx,.txt
+medium|Which protocol is used to access websites?|HTTP|FTP,SMTP,HTTP,SSH
+medium|Which database language is used to manage data?|SQL|HTML,CSS,SQL,Python
+
+hard|What is the use of SQL?|Managing databases|Creating games,Editing videos,Managing databases,Designing graphics
+hard|Which Python framework is used for web development?|Flask|TensorFlow,Flask,OpenCV,NumPy
+hard|Which company developed Java?|Sun Microsystems|Google,Microsoft,Sun Microsystems,IBM
+hard|What is deep learning?|Advanced form of machine learning|Database tool,Advanced form of machine learning,Programming language,Networking protocol
+hard|Which module is commonly used for working with dates in Python?|datetime|random,datetime,math,string
